@@ -1,11 +1,26 @@
-# Ignore system files
+# ==========================================
+# 🖥️ Operating System Files
+# ==========================================
 .DS_Store
 Thumbs.db
+desktop.ini
 
-# Ignore temporary Office files
+# ==========================================
+# 📝 Microsoft Office Temporary Files
+# (Ignores the ~$ lock files when Word/Excel is open)
+# ==========================================
 ~$*.docx
+~$*.doc
 ~$*.xlsx
+~$*.xls
 ~$*.pptx
+~$*.ppt
 
-# Ignore log files
+# ==========================================
+# 🚫 Temporary & Backup Files
+# ==========================================
+*.tmp
+*.bak
+*.swp
 *.log
+
